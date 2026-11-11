@@ -62,6 +62,15 @@ nCr = nPr ÷ r!      （選ぶだけ）
 ```
 
 - 例：1,600×1,200、24ビット → 5.76Mバイト/枚
+
+### 単位の換算（1,000か1024か） [FE]
+
+```
+問題文に指定あり → 指定に従う
+指定なし → 1k=10³、1M=10⁶ で計算
+（1024で割る値は MiB。答えは
+  たいてい同じ選択肢になる）
+```
 - 関連：[画像データの知識](3_technology-elements/08_information-media/image-data/knowledge.md)、[メモリの知識](2_computer-system/03_computer-components/memory/knowledge.md)
 
 ## ネットワーク（伝送時間など）
