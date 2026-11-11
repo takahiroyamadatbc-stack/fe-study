@@ -93,6 +93,7 @@
 
 - [プログラム言語](../../../1_fundamentals/02_algorithm-programming/programming-languages/knowledge.md)：CGI を書く言語（Perl、PHP など）
 - [LANの基礎](../lan-basics/knowledge.md)：同じ「ネットワーク」の別の論点
+- [SSL/TLSとデジタル証明書](../../11_security/ssl-tls/knowledge.md)：HTTPS の暗号化と証明書の仕組み
 
 ## 関連問題
 

@@ -9,6 +9,7 @@
 ## よく問われる知識
 
 - [セキュリティの知識](../../3_technology-elements/11_security/knowledge.md)
+- [SSL/TLSとデジタル証明書の知識](../../3_technology-elements/11_security/ssl-tls/knowledge.md)
 
 ## 問題
 

@@ -27,9 +27,42 @@ nCr = nPr ÷ r!      （選ぶだけ）
 - 例：5人から3人 → ₅P₃＝60、₅C₃＝10
 - 関連：[場合の数と確率の知識](1_fundamentals/01_basic-theory/combinatorics/knowledge.md)
 
+### 基数変換 [FE]
+
+```
+16進数の小数 0.abc
+ = abc(16進の整数) ÷ 16³
+2進数4桁 = 16進数1桁
+```
+
+- 例：0.248（16進）→ 584 ÷ 4096 ＝ 73/512
+- 関連：[基数変換の知識](1_fundamentals/01_basic-theory/number-systems/knowledge.md)
+
 ## システムの評価（稼働率・性能など）
 
-（まだありません）
+### 処理時間と単位 [FE]
+
+```
+1秒 = 1,000ミリ秒
+1ミリ秒 = 1,000マイクロ秒
+「長くならない」→ 1年後 ≦ 現在
+```
+
+- 例：1年後の1件 (1,000x＋400)ms × 1.5倍 ≦ 1,500ms → x ≦ 0.6
+- 関連：[システムの性能計算の知識](2_computer-system/04_system-components/performance/knowledge.md)
+
+## 画像・メモリ（データ量）
+
+### 画像のデータ量 [FE]
+
+```
+1枚 = 横 × 縦 × 1画素のバイト数
+色数 2ⁿ色 → nビット（÷8でバイト）
+枚数 = 容量 ÷ 1枚（切り捨て）
+```
+
+- 例：1,600×1,200、24ビット → 5.76Mバイト/枚
+- 関連：[画像データの知識](3_technology-elements/08_information-media/image-data/knowledge.md)、[メモリの知識](2_computer-system/03_computer-components/memory/knowledge.md)
 
 ## ネットワーク（伝送時間など）
 

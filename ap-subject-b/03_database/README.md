@@ -9,6 +9,7 @@
 ## よく問われる知識
 
 - [データベースの知識](../../3_technology-elements/09_database/knowledge.md)
+- [SQLとデータ操作の知識](../../3_technology-elements/09_database/sql/knowledge.md)
 
 ## 問題
 
