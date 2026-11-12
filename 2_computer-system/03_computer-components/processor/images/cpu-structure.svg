@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560" width="360" height="560" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect width="360" height="560" fill="#ffffff"/>
+
+  <!-- 主記憶 -->
+  <rect x="20" y="16" width="320" height="76" rx="8" fill="#eef3fb" stroke="#4a6fa5" stroke-width="1.5"/>
+  <text x="180" y="36" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f3b63">主記憶（メインメモリ）</text>
+  <rect x="40" y="46" width="120" height="36" rx="5" fill="#fff" stroke="#4a6fa5"/>
+  <text x="100" y="69" text-anchor="middle" font-size="13" fill="#222">命令</text>
+  <rect x="200" y="46" width="120" height="36" rx="5" fill="#fff" stroke="#4a6fa5"/>
+  <text x="260" y="69" text-anchor="middle" font-size="13" fill="#222">データ</text>
+
+  <!-- CPU -->
+  <rect x="10" y="130" width="340" height="415" rx="10" fill="#fafafa" stroke="#555" stroke-width="1.5"/>
+  <text x="180" y="150" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">CPU（中央処理装置）</text>
+
+  <!-- メモリアドレスレジスタ -->
+  <rect x="30" y="160" width="115" height="38" rx="5" fill="#fff" stroke="#888"/>
+  <text x="87" y="176" text-anchor="middle" font-size="11" fill="#222">メモリアドレス</text>
+  <text x="87" y="191" text-anchor="middle" font-size="11" fill="#222">レジスタ</text>
+
+  <!-- 制御装置 -->
+  <rect x="20" y="212" width="160" height="320" rx="8" fill="#fdf2e9" stroke="#d68910" stroke-width="1.5"/>
+  <text x="100" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#9c5a00">制御装置</text>
+  <rect x="30" y="262" width="115" height="36" rx="5" fill="#fff" stroke="#d68910"/>
+  <text x="87" y="285" text-anchor="middle" font-size="12" fill="#222">プログラムカウンタ</text>
+  <rect x="30" y="352" width="115" height="36" rx="5" fill="#fff" stroke="#d68910"/>
+  <text x="87" y="375" text-anchor="middle" font-size="12" fill="#222">命令レジスタ</text>
+  <rect x="30" y="442" width="115" height="36" rx="5" fill="#fff" stroke="#d68910"/>
+  <text x="87" y="465" text-anchor="middle" font-size="12" fill="#222">命令デコーダ</text>
+
+  <!-- 演算装置 -->
+  <rect x="190" y="212" width="150" height="320" rx="8" fill="#eafaf1" stroke="#1e8449" stroke-width="1.5"/>
+  <text x="265" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#14632f">演算装置</text>
+  <rect x="200" y="352" width="130" height="36" rx="5" fill="#fff" stroke="#1e8449"/>
+  <text x="265" y="375" text-anchor="middle" font-size="12" fill="#222">アキュムレータ</text>
+  <rect x="200" y="442" width="130" height="36" rx="5" fill="#fff" stroke="#1e8449"/>
+  <text x="265" y="465" text-anchor="middle" font-size="12" fill="#222">ALU（演算）</text>
+
+  <!-- ① PC → MAR → 主記憶 -->
+  <line x1="70" y1="262" x2="70" y2="200" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+  <line x1="70" y1="160" x2="70" y2="84" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="76" y="118" font-size="11" fill="#333">① アドレス</text>
+
+  <!-- ② 命令 → 命令レジスタ -->
+  <polyline points="153,82 153,370 147,370" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="148" y="340" text-anchor="end" font-size="11" fill="#333">② 命令を読む</text>
+
+  <!-- ③ 命令レジスタ → デコーダ -->
+  <line x1="87" y1="388" x2="87" y2="440" stroke="#333" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="93" y="419" font-size="11" fill="#333">③ 解読</text>
+
+  <!-- ④ デコーダ → ALU（制御信号） -->
+  <line x1="145" y1="460" x2="198" y2="460" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#b)"/>
+  <text x="150" y="500" font-size="11" fill="#c0392b">④ 制御信号</text>
+  <text x="150" y="514" font-size="11" fill="#c0392b">（何をするか指示）</text>
+
+  <!-- ⑤ データ ↔ アキュムレータ -->
+  <line x1="290" y1="84" x2="290" y2="350" stroke="#333" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="296" y="290" font-size="11" fill="#333">⑤</text>
+  <text x="296" y="304" font-size="11" fill="#333">データ</text>
+
+  <!-- ALU ↔ アキュムレータ -->
+  <line x1="240" y1="390" x2="240" y2="440" stroke="#333" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="246" y="419" font-size="11" fill="#333">⑥ 計算・結果</text>
+
+  <!-- PC +1 -->
+  <text x="87" y="314" text-anchor="middle" font-size="10" fill="#9c5a00">（次の命令へ +1）</text>
+</svg>

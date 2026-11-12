@@ -30,7 +30,7 @@
 | [基礎理論](1_fundamentals/01_basic-theory/README.md) | 26-11-12 | 2 |
 | [アルゴリズムとプログラミング](1_fundamentals/02_algorithm-programming/README.md) | 26-11-05 | 1 |
 | **[コンピュータシステム](2_computer-system/README.md)** | | |
-| [コンピュータ構成要素](2_computer-system/03_computer-components/README.md) | 26-11-12 | 2 |
+| [コンピュータ構成要素](2_computer-system/03_computer-components/README.md) | 26-11-13 | 2 |
 | [システム構成要素](2_computer-system/04_system-components/README.md) | 26-11-12 | 2 |
 | [ソフトウェア](2_computer-system/05_software/README.md) | 26-11-12 | 1 |
 | [ハードウェア](2_computer-system/06_hardware/README.md) | - | 0 |
